@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Flashcard Quiz App</h1>
+    <p id="card-count">Card 1 of 3</p>
+
+    <div class="card-scene">
+        <div class="flashcard" id="flashcard">
+            <div class="card-face card-front">
+                <h3 class="card-side">Question</h3>
+                <p id="question-text">Loading...</p>
+            </div>
+            <div class="card-face card-back">
+                <h3 class="card-side">Answer</h3>
+                <p id="answer-text">Loading...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-buttons">
+        <button id="prev-btn">Previous</button>
+        <button id="toggle-btn" class="primary-btn">Show Answer</button>
+        <button id="next-btn">Next</button>
+    </div>
+
+    <div class="manage-buttons">
+        <button id="add-btn" class="success-btn">Add Card</button>
+        <button id="edit-btn">Edit Card</button>
+        <button id="delete-btn" class="danger-btn">Delete Card</button>
+    </div>
+
+    <div id="form-container" class="form-container hidden">
+        <h3 id="form-title">Add New Flashcard</h3>
+        <form id="card-form">
+            <label for="question-input">Question:</label>
+            <textarea id="question-input" rows="3" required></textarea>
+
+            <label for="answer-input">Answer:</label>
+            <textarea id="answer-input" rows="3" required></textarea>
+
+            <div class="form-buttons">
+                <button type="submit" class="primary-btn">Save</button>
+                <button type="button" id="cancel-btn">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
